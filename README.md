@@ -128,3 +128,4 @@ connection types or some part of the Steamworks SDK.
 Did you find a security vulnerability?  Please inform us responsibly; you may
 be eligible for a bug bounty.  See the [security policy](SECURITY.md) for more
 information.
+.
